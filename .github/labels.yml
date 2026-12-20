@@ -1,0 +1,18 @@
+# Etiquetas del proyecto. Se pueden crear a mano o con una acción tipo "label-sync".
+- { name: backend-spring, color: "6DB33F", description: "API Spring Boot" }
+- { name: backend-odoo,   color: "714B67", description: "Módulo Odoo y modelo de datos" }
+- { name: frontend-qt,    color: "41CD52", description: "Aplicación Qt de administración" }
+- { name: frontend-app,   color: "3DDC84", description: "App móvil" }
+- { name: docs,           color: "0075CA", description: "Documentación" }
+- { name: tests,          color: "FBCA04", description: "Pruebas" }
+- { name: cloud,          color: "1D76DB", description: "Despliegue en la nube" }
+- { name: sostenibilitat, color: "0E8A16", description: "Indicadores y criterios de sostenibilidad" }
+- { name: UX,             color: "D876E3", description: "Experiencia de usuario y prototipos" }
+- { name: bug,            color: "D73A4A", description: "Algo no funciona" }
+- { name: RA-AD,          color: "C5DEF5", description: "Acceso a datos" }
+- { name: RA-PSP,         color: "C5DEF5", description: "Programación de servicios y procesos" }
+- { name: RA-DI,          color: "C5DEF5", description: "Desarrollo de interfaces" }
+- { name: RA-PMDM,        color: "C5DEF5", description: "Programación multimedia y dispositivos móviles" }
+- { name: RA-SGE,         color: "C5DEF5", description: "Sistemas de gestión empresarial" }
+- { name: RA-NUVOL,       color: "C5DEF5", description: "Introducción a la nube pública" }
+- { name: RA-SOST,        color: "C5DEF5", description: "Sostenibilidad" }

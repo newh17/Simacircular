@@ -1,0 +1,40 @@
+site_name: SIMACIRCULAR
+site_description: Plataforma de economía circular para la comunidad educativa
+docs_dir: docs
+theme:
+  name: material
+  language: es
+  palette:
+    primary: green
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Inicio: index.md
+  - Producto:
+      - Ficha del reto: producto/ficha-reto.md
+      - Actores y casos de uso: producto/actores-casos-uso.md
+      - Alcance del MVP: producto/alcance.md
+  - Requisitos: requisitos/index.md
+  - Arquitectura: arquitectura/index.md
+  - Datos:
+      - Modelo de datos: datos/modelo-datos.md
+      - Diagramas de estados: datos/estados.md
+  - API: api/index.md
+  - Prototipos: prototipos/index.md
+  - Sostenibilidad: sostenibilidad/indicadores.md
+  - Decisiones (ADR): decisiones/index.md
+  - Diario de seguimiento: diario/index.md

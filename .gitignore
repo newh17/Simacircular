@@ -1,0 +1,32 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+.env
+.idea/
+.vscode/
+*.iml
+
+# MkDocs
+site/
+
+# Java / Spring Boot
+backend/target/
+backend/build/
+backend/.gradle/
+*.class
+
+# Python / Odoo
+__pycache__/
+*.pyc
+
+# Qt
+admin-qt/build*/
+*.pro.user
+CMakeLists.txt.user
+
+# Android / Flutter
+app-movil/**/build/
+app-movil/.gradle/
+app-movil/local.properties
+app-movil/.dart_tool/

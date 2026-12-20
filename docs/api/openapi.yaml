@@ -1,0 +1,15 @@
+openapi: 3.0.3
+info:
+  title: SIMACIRCULAR API
+  version: 0.1.0
+  description: Contrato de la API REST de SIMACIRCULAR (S0-20).
+servers:
+  - url: http://localhost:8080/api
+paths:
+  /objetos:
+    get:
+      summary: Listar objetos disponibles
+      responses:
+        "200":
+          description: Lista de objetos
+# Completar: auth, objetos, solicitudes, transacciones, indicadores, esquemas y errores.
