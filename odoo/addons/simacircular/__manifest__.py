@@ -2,7 +2,7 @@
     "name": "SIMACIRCULAR",
     "summary": "Economía circular y reutilización para la comunidad educativa",
     "description": "Modelos de datos, vistas CRUD e informes de la plataforma SIMACIRCULAR.",
-    "version": "17.0.0.1.0",
+    "version": "19.0.0.1.0",
     "category": "Services",
     "author": "Antuan, Mateo, Marc, Carles · IES Lluís Simarro",
     "license": "LGPL-3",
